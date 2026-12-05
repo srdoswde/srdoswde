@@ -1,7 +1,7 @@
 # Hello There!
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="dark_mode (2).svg" />
   <img alt="roowee's GitHub profile" src="dark_mode.svg" />
 </picture>
 
