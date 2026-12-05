@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg" />
   <source media="(prefers-color-scheme: light)" srcset="light_mode.svg" />
-  <img alt="vrfortes's GitHub profile" src="dark_mode.svg" />
+  <img alt="roowee's GitHub profile" src="dark_mode.svg" />
 </picture>
 
 <div align="center">
